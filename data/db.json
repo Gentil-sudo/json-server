@@ -1,0 +1,51 @@
+{
+  "animais": [
+    { "id": 1, "nome": "Bolinha",   "tipo": "cachorro", "sexo": "Macho",  "idade": "2 anos",  "porte": "Médio",   "status": "disponivel", "saude": ["Vacinado"] },
+    { "id": 2, "nome": "Mimi",      "tipo": "gato",     "sexo": "Fêmea",  "idade": "1 ano",   "porte": "Pequeno", "status": "disponivel", "saude": ["Castrada"] },
+    { "id": 3, "nome": "Thor",      "tipo": "cachorro", "sexo": "Macho",  "idade": "4 anos",  "porte": "Grande",  "status": "disponivel", "saude": ["Castrado"] },
+    { "id": 4, "nome": "Amendoim",  "tipo": "gato",     "sexo": "Macho",  "idade": "6 meses", "porte": "Filhote", "status": "disponivel", "saude": ["Vacinado"] },
+    { "id": 5, "nome": "Mel",       "tipo": "cachorro", "sexo": "Fêmea",  "idade": "3 anos",  "porte": "Médio",   "status": "disponivel", "saude": ["Vermifugado"] },
+    { "id": 6, "nome": "Caju",      "tipo": "gato",     "sexo": "Macho",  "idade": "2 anos",  "porte": "Médio",   "status": "disponivel", "saude": ["Castrado"] }
+  ],
+
+  "doacoes": [
+    { "id": 1, "doador_nome": "Enzo Gentil",  "doador_cpf": "000.000.000-00", "doador_email": "example@email.com",  "doador_telefone": "(99) 99999-9999", "valor": 150, "metodo_pagamento": "pix",    "data": "2025-04-23", "descricao": "Doação PIX" },
+    { "id": 2, "doador_nome": "Maria Souza",  "doador_cpf": "111.111.111-11", "doador_email": "maria@email.com",    "doador_telefone": "(31) 98888-8888", "valor": 250, "metodo_pagamento": "cartao", "data": "2025-04-19", "descricao": "Doação cartão" },
+    { "id": 3, "doador_nome": "Carlos Lima",  "doador_cpf": "222.222.222-22", "doador_email": "carlos@email.com",   "doador_telefone": "(31) 97777-7777", "valor": 100, "metodo_pagamento": "boleto", "data": "2025-04-17", "descricao": "Doação boleto" }
+  ],
+
+  "movimentacoes_financeiras": [
+    { "id": 1, "data": "2025-04-23", "descricao": "Doação PIX",      "valor":  150, "tipo": "entrada", "categoria": null },
+    { "id": 2, "data": "2025-04-22", "descricao": "Ração mensal",    "valor": -480, "tipo": "saida",   "categoria": "Alimentação" },
+    { "id": 3, "data": "2025-04-20", "descricao": "Consulta Thor",   "valor": -220, "tipo": "saida",   "categoria": "Saúde & Veterinário" },
+    { "id": 4, "data": "2025-04-20", "descricao": "Evento adoção",   "valor":  -85, "tipo": "saida",   "categoria": "Divulgação & Eventos" },
+    { "id": 5, "data": "2025-04-19", "descricao": "Doação cartão",   "valor":  250, "tipo": "entrada", "categoria": null },
+    { "id": 6, "data": "2025-04-18", "descricao": "Castração Mel",   "valor": -330, "tipo": "saida",   "categoria": "Saúde & Veterinário" },
+    { "id": 7, "data": "2025-04-17", "descricao": "Doação boleto",   "valor":  100, "tipo": "entrada", "categoria": null },
+    { "id": 8, "data": "2025-04-16", "descricao": "Vacinas lote",    "valor": -190, "tipo": "saida",   "categoria": "Saúde & Veterinário" }
+  ],
+
+  "categorias_gastos": [
+    { "id": 1, "nome": "Alimentação",            "percentual": 38 },
+    { "id": 2, "nome": "Saúde & Veterinário",    "percentual": 32 },
+    { "id": 3, "nome": "Abrigo & Infraestrutura","percentual": 18 },
+    { "id": 4, "nome": "Divulgação & Eventos",   "percentual": 7  },
+    { "id": 5, "nome": "Administrativo",         "percentual": 5  }
+  ],
+
+  "funcionarios": [
+    { "id": 1, "nome": "Ana Beatriz Lima",     "email": "ana@petops.com",      "cargo": "Médica Veterinária",      "departamento": "Veterinária",        "contrato": "CLT",    "admissao": "2021-03-10", "salario": 4800.00, "beneficios": ["Vale Transporte", "Vale Refeição"] },
+    { "id": 2, "nome": "Carlos Eduardo Souza", "email": "carlos@petops.com",   "cargo": "Coord. de Adoção",        "departamento": "Adoção",             "contrato": "PJ",     "admissao": "2022-07-15", "salario": 4200.00, "beneficios": ["Vale Refeição"] },
+    { "id": 3, "nome": "Fernanda Oliveira",    "email": "fernanda@petops.com", "cargo": "Analista de Comunicação", "departamento": "Comunicações",       "contrato": "PJ",     "admissao": "2022-09-28", "salario": 3500.00, "beneficios": ["Home Office"] },
+    { "id": 4, "nome": "Rafael Torres",        "email": "rafael@petops.com",   "cargo": "Desenvolvedor Web",       "departamento": "Tecnologia",         "contrato": "CLT",    "admissao": "2023-04-18", "salario": 4800.00, "beneficios": ["Vale Transporte", "Gympass"] },
+    { "id": 5, "nome": "Juliana Nicolau",      "email": "juliana@petops.com",  "cargo": "Assist. Administrativo",  "departamento": "Administrativo",     "contrato": "CLT",    "admissao": "2019-11-04", "salario": 2400.00, "beneficios": ["Vale Transporte", "Vale Refeição"] },
+    { "id": 6, "nome": "Bruno Almeida",        "email": "bruno@petops.com",    "cargo": "Estagiário de Vet.",      "departamento": "Veterinária",        "contrato": "Estágio","admissao": "2024-02-01", "salario": 1200.00, "beneficios": ["Vale Transporte"] },
+    { "id": 7, "nome": "Marianne Castro",      "email": "marianne@petops.com", "cargo": "Captação de Recursos",    "departamento": "Captação de Recursos","contrato": "PJ",    "admissao": "2023-09-12", "salario": 4800.00, "beneficios": ["Vale Refeição"] }
+  ],
+
+  "voluntarios": [
+    { "id": 1, "nome": "Lucia Ferreira", "email": "lucia@email.com", "telefone": "(31) 99111-2222", "area": "Eventos",    "disponibilidade": "fins de semana" },
+    { "id": 2, "nome": "Pedro Henrique", "email": "pedro@email.com", "telefone": "(31) 99333-4444", "area": "Transporte", "disponibilidade": "segunda e quarta" },
+    { "id": 3, "nome": "Sofia Andrade",  "email": "sofia@email.com", "telefone": "(31) 99555-6666", "area": "Fotografia", "disponibilidade": "sob demanda" }
+  ]
+}
